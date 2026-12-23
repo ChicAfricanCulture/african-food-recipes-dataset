@@ -1,0 +1,40 @@
+{
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "title": "African Food Recipes Dataset: Sight, Smell, Taste, Touch and Sound in African Foodways",
+  "description": "<p>Every published post on <a href=\"https://www.africanfood.recipes\">African Food Recipes</a> by Ivy Newton, as structured data. It records how African foods look, smell, taste, feel and sound, who noticed, which sources say so, and what nobody has recorded yet.</p>",
+  "creators": [
+    {
+      "name": "Newton, Ivy",
+      "affiliation": "The African Gourmet",
+      "orcid": "0009-0005-1533-5414"
+    }
+  ],
+  "keywords": [
+    "African food",
+    "African foodways",
+    "sensory description",
+    "food memory",
+    "archival silence",
+    "culinary heritage"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25524276",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.25547569",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://www.africanfood.recipes",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}
