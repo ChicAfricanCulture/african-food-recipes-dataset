@@ -1,5 +1,7 @@
 # African Food Recipes Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25584929.svg)](https://doi.org/10.5281/zenodo.25584929)
+
 How African foods look, smell, taste, feel and sound: who noticed, which source says so, and what nobody has recorded yet.
 
 This is every published post on [African Food Recipes](https://www.africanfood.recipes), by Ivy Newton, as data you can open in a spreadsheet or load into code.
@@ -64,6 +66,10 @@ python scripts/build_dataset.py
 - [Foodway Record](https://doi.org/10.5281/zenodo.25547569): a format for recording who speaks for, teaches and works behind African food practices.
 
 ## How to cite
+
+> Newton, Ivy. *African Food Recipes Dataset: Sight, Smell, Taste, Touch and Sound in African Foodways*. Version 1.0.1. Zenodo, 2026. https://doi.org/10.5281/zenodo.25584930
+
+To cite the dataset as a whole and not one version, use https://doi.org/10.5281/zenodo.25584929
 
 Use "Cite this repository" on GitHub, or see `CITATION.cff`. ORCID: [0009-0005-1533-5414](https://orcid.org/0009-0005-1533-5414)
 
