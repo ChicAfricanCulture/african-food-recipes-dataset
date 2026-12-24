@@ -4,7 +4,7 @@ How African foods look, smell, taste, feel and sound: who noticed, which source 
 
 This is every published post on [African Food Recipes](https://www.africanfood.recipes), by Ivy Newton, as data you can open in a spreadsheet or load into code.
 
-## What is in version 1.0.0
+## What is in version 1.0.1
 
 | File | One row is | Rows |
 |---|---|---|
@@ -15,7 +15,7 @@ This is every published post on [African Food Recipes](https://www.africanfood.r
 | `data/posts.json` | a post, with its original HTML | 24 |
 | `data/summary.json` | counts, and what changed in the last refresh | |
 
-These counts are for version 1.0.0. `data/summary.json` always has the current ones.
+These counts are for version 1.0.1. `data/summary.json` always has the current ones.
 
 ## The gaps are data
 
